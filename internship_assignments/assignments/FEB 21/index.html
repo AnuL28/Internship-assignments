@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Landing Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Landing Section */
+        .landing {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 50px;
+            min-height: 100vh;
+            background: linear-gradient(to right, #3498db, #6dd5fa);
+            color: white;
+        }
+
+        /* Left Content */
+        .content {
+            flex: 1;
+            padding-right: 20px;
+        }
+
+        .content h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .content p {
+            font-size: 18px;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            padding: 12px 20px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1a252f;
+        }
+
+        /* Right Image */
+        .image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .image img {
+            width: 80%;
+            max-width: 400px;
+        }
+
+        /* 📱 Mobile Responsive */
+        @media (max-width: 768px) {
+            .landing {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px;
+            }
+
+            .content {
+                padding-right: 0;
+            }
+
+            .content h1 {
+                font-size: 28px;
+            }
+
+            .image img {
+                width: 100%;
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<section class="landing">
+
+    <!-- Left Side -->
+    <div class="content">
+        <h1>Welcome to My Portfolio</h1>
+        <p>
+            I am a Computer Science student passionate about building modern web applications 
+            and solving real-world problems.
+        </p>
+        <button class="btn">Get Started</button>
+    </div>
+
+    <!-- Right Side -->
+    <div class="image">
+        <img src="https://via.placeholder.com/400" alt="Landing Image">
+    </div>
+
+</section>
+
+</body>
+</html>
